@@ -23,7 +23,7 @@ At the end of kickoff, the project should have enough recorded context to estima
 
 ## First Pass
 
-1. Read available context: `README.md`, `docs/project/`, `docs/pages/`, `docker-compose.yml`, WordPress theme/plugin files, package/composer config, Figma notes, content docs, and deployment notes.
+1. Read available context: `README.md`, `docs/project/`, `docs/pages/`, `docker-compose.yml`, WordPress theme/plugin files, package/composer config, design source notes, content docs, and deployment notes.
 2. Create or update the core project documents if they are missing.
 3. Produce a short status: what is known, what is assumed, what blocks planning, and the next three questions.
 4. Wait for answers when missing information would materially affect scope, architecture, content, SEO, forms, integrations, or delivery order.
@@ -52,7 +52,7 @@ Use phases as a practical delivery frame, adapting their granularity to project 
 
 1. Intake and discovery: collect objectives, audience, sitemap, content, designs, integrations, constraints, and approvals.
 2. Architecture: choose theme/plugin strategy, block model, custom post types, fields, forms, SEO/schema baseline, local environment, and deployment flow.
-3. Design translation: derive tokens, components, responsive behavior, and Gutenberg editing rules from approved design sources.
+3. Design translation: derive tokens, components, responsive behavior, and Gutenberg editing rules from the approved design source, whether it is Figma, an AI-generated mockup, an existing site, screenshots, static HTML/CSS, a PDF, a brand system, or another agreed reference.
 4. Implementation: build in small reviewable increments, keeping docs and decisions current.
 5. QA and hardening: verify responsive behavior, browser basics, forms, editing experience, performance, accessibility, SEO, security basics, and content completeness.
 6. Staging approval and release: document remaining risks, deployment steps, rollback plan, and final approval.

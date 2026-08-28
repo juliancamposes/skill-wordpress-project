@@ -65,8 +65,8 @@ Commercial and scope:
 
 Brand, design, and content:
 
-- Is there an approved Figma, brand guide, logo package, image library, or copy deck?
-- Are desktop, tablet, and mobile designs approved, or should responsive behavior be inferred?
+- What is the approved design source: Figma, AI-generated mockup, existing website, screenshots, static HTML/CSS, PDF, brand guide, or another reference?
+- Are desktop, tablet, and mobile designs approved, or should responsive behavior be inferred from the available source?
 - Who owns final copy and image selection?
 - Are there legal, claim, tone, or industry restrictions?
 
@@ -107,6 +107,13 @@ Architecture approval:
 - Required plugins and external services are named.
 - Local, staging, and deployment flow are clear.
 - Significant tradeoffs are recorded in `DECISIONS.md`.
+
+Design translation approval:
+
+- The canonical design source is named and accessible.
+- Any secondary references are ranked so contradictions can be resolved.
+- Missing states, responsive behavior, typography, spacing, imagery, icons, and interactions are documented as inferred or pending.
+- If the design source is AI-generated or previously implemented, feasibility gaps and WordPress editing implications are recorded before build.
 
 Implementation readiness:
 
