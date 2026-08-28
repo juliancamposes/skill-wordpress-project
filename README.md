@@ -21,3 +21,5 @@ Usa $wp-new-project-flow para iniciar este proyecto WordPress desde cero.
 - `SKILL.md`: main skill instructions.
 - `references/project-intake.md`: reusable intake checklist, question bank, phase gates, local WordPress baseline, change control, and handoff checklist.
 - `agents/openai.yaml`: display metadata for Codex.
+- `claude/wp-new-project-flow/`: Claude-compatible skill package.
+- `dist/wp-new-project-flow-claude.zip`: uploadable Claude skill archive, generated from the Claude package.
