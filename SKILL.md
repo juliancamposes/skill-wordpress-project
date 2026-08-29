@@ -17,6 +17,8 @@ At the end of kickoff, the project should have enough recorded context to estima
 - Ask no more than three questions per round, grouped by the decision they unblock.
 - Do not ask for secrets in chat. Ask what system will provide credentials or note the dependency as blocked.
 - Record answers, assumptions, decisions, and open questions as project documents after each discovery round.
+- Use local Git version control from the start. If the project folder is not a Git repository, initialize one before substantive edits.
+- Commit at the end of each completed phase, approved gate, or meaningful implementation step, using clear messages that name the phase or scope.
 - Do not silently implement scope changes. Log them, explain impact, and get approval before continuing affected work.
 - Require explicit user approval before moving from discovery to architecture, from architecture to implementation, before production deployment, and after page-level QA for important pages.
 - Use existing repository conventions first. If the repo already has stricter instructions, follow them.
@@ -27,6 +29,14 @@ At the end of kickoff, the project should have enough recorded context to estima
 2. Create or update the core project documents if they are missing.
 3. Produce a short status: what is known, what is assumed, what blocks planning, and the next three questions.
 4. Wait for answers when missing information would materially affect scope, architecture, content, SEO, forms, integrations, or delivery order.
+
+## Version Control
+
+When starting a project from zero, create a local Git repository unless one already exists. Add a project-appropriate `.gitignore` before the first commit so generated files, dependencies, credentials, uploads, database dumps, and local environment artifacts are not tracked accidentally.
+
+Make an initial commit after the baseline project structure and documentation exist. After that, commit at the end of each finished phase or meaningful step: discovery docs, architecture docs, environment setup, design translation, page/template implementation, QA fixes, staging prep, and handoff. If there are no file changes, state that no commit was needed.
+
+Before each commit, inspect `git status` and only stage files that belong to the current step. Never commit secrets, credentials, private keys, production database dumps, or unrelated user changes.
 
 ## Project Records
 

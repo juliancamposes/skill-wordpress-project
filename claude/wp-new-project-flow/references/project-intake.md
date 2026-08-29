@@ -146,6 +146,32 @@ For a new local repository, prefer a documented stack similar to:
 
 Document deviations in `DECISIONS.md`.
 
+## Version Control Baseline
+
+At project start:
+
+- Run `git status` or `git rev-parse --show-toplevel` to detect whether a repository already exists.
+- If there is no repository, initialize a local Git repository on the project root and use `main` as the default branch unless the user or host has another convention.
+- Create a `.gitignore` before the first commit. For WordPress projects, normally ignore local environment files, dependency directories, build outputs, logs, cache files, uploads, backups, exports, database dumps, and secrets.
+- Do not ignore custom source code under `wp-content/themes/`, `wp-content/plugins/`, or project documentation.
+- Make an initial commit after the local baseline, README, and first project records exist.
+
+Commit cadence:
+
+- Commit after each discovery/documentation round that materially changes project records.
+- Commit after each approved gate: discovery, architecture, design translation, implementation milestone, QA, staging prep, and handoff.
+- Commit after environment setup changes such as Docker, DDEV, Composer, npm, WP-CLI, theme scaffolding, or plugin scaffolding.
+- Commit page or component work in coherent increments, preferably one page/template/component family at a time.
+- Use commit messages that identify the completed step, for example `Document discovery baseline`, `Add local WordPress environment`, `Implement home page template`, or `Record staging QA`.
+
+Before every commit:
+
+1. Inspect `git status`.
+2. Review relevant diffs when changes are non-trivial.
+3. Stage only files that belong to the current step.
+4. Exclude secrets, credentials, private keys, production dumps, personal IDE state, generated dependency folders, uploads, and unrelated user changes.
+5. If there are no relevant changes, state that no commit is needed.
+
 ## Change Control
 
 When the user changes requirements, content, design, integrations, deadline, or target browser/device support after a gate has been approved:
